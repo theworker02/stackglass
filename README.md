@@ -31,7 +31,7 @@
 <p align="center">
   <a href="https://github.com/theworker02/stackglass/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/theworker02/stackglass/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/theworker02/stackglass/releases"><img alt="Release" src="https://img.shields.io/github/v/release/theworker02/stackglass?label=release"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Proprietary%20(source--available)-61D6C5"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-61D6C5"></a>
   <a href="https://github.com/theworker02/stackglass/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/theworker02/stackglass/actions/workflows/test.yml/badge.svg"></a>
   <a href="apps/docs/mcp/tools.md"><img alt="MCP" src="https://img.shields.io/badge/MCP-22%20tools-72A7FF"></a>
   <a href="https://theworker02.github.io/stackglass/"><img alt="Documentation" src="https://img.shields.io/badge/docs-github%20pages-93F1E4"></a>
@@ -294,13 +294,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
